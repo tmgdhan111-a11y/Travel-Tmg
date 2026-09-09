@@ -1,0 +1,173 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Helvetica Neue', Arial, sans-serif, 'Hiragino Kaku Gothic ProN';
+    background-color: #eef2f5;
+    color: #333;
+    line-height: 1.8;
+    padding: 15px;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    background: #fff;
+    margin: 0 auto;
+    padding: 40px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    border-bottom: 3px solid #0056b3;
+    padding-bottom: 20px;
+    margin-bottom: 25px;
+}
+
+.header h1 {
+    font-size: 32px;
+    color: #0056b3;
+    margin-bottom: 8px;
+}
+
+.header p {
+    color: #555;
+    font-size: 1.1rem;
+}
+
+.company-info {
+    font-size: 15px;
+    line-height: 1.6;
+    text-align: right;
+}
+
+.tour-title {
+    text-align: center;
+    background: #eef2f7;
+    padding: 18px;
+    font-weight: bold;
+    font-size: 24px;
+    margin-bottom: 30px;
+    border: 1px solid #dcdcdc;
+    border-radius: 6px;
+    color: #2c3e50;
+}
+
+.info-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 35px;
+}
+
+.info-table th, .info-table td {
+    border: 1px solid #ccc;
+    padding: 16px;
+    text-align: center;
+    font-size: 16px;
+}
+
+.info-table th {
+    background-color: #f2f2f2;
+    color: #222;
+}
+
+.timeline {
+    margin-top: 20px;
+    margin-bottom: 40px;
+}
+
+.timeline-item {
+    display: flex;
+    margin-bottom: 16px;
+    border-left: 5px solid #0056b3;
+    padding-left: 20px;
+}
+
+.time {
+    font-weight: bold;
+    width: 160px;
+    color: #0056b3;
+    font-size: 17px;
+}
+
+.details {
+    font-size: 17px;
+}
+
+.section-heading {
+    font-size: 1.6rem;
+    color: #0056b3;
+    border-bottom: 3px solid #0056b3;
+    padding-bottom: 10px;
+    margin-top: 50px;
+    margin-bottom: 30px;
+}
+
+/* Gallery layout */
+.gallery {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.card {
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #d0d0d0;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Photo ko container ra fitting milaeko */
+.card img {
+    width: 100%;
+    max-height: 500px;
+    object-fit: contain; /* Photo cut nabhai purai dekhine gari */
+    background-color: #000; /* Background black rakhda photo ramro dekhincha */
+    display: block;
+    margin: 0 auto;
+}
+
+.card-content {
+    padding: 30px;
+}
+
+.card-content h3 {
+    font-size: 1.6rem;
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+
+.card-content p {
+    font-size: 1.15rem;
+    color: #444;
+    line-height: 1.8;
+}
+
+.notes {
+    font-size: 15px;
+    color: #444;
+    background: #fff9db;
+    padding: 22px;
+    border-left: 6px solid #f59f00;
+    border-radius: 6px;
+    margin-top: 30px;
+    line-height: 1.8;
+}
+
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #ddd;
+    color: #666;
+    font-size: 1rem;
+}
